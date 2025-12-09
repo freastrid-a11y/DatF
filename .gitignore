@@ -1,0 +1,16 @@
+# --- OS System Files (Junk) ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Editor Settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs and Temporary Files ---
+*.log
+tmp/
+temp/
